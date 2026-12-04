@@ -2221,11 +2221,12 @@ value must be stored in its canonical representation, unless the
 application explicitly indicates that some other representation is
 preferred.
 
-The `name` member specifies the name of a generator to use, and defaults
-to the entity name of the entity in which the `GeneratedValue` annotation
-occurs. If the `name` is not specified, and if there is no generator with
-the defaulted name, then the persistence provider supplies a default id
-generator, of a type compatible with the value of the `strategy` member.
+The `generator` member specifies the name of a generator to use, and
+defaults to the entity name of the entity in which the `GeneratedValue`
+annotation occurs. If the `generator` is not specified, and if there is
+no generator with the defaulted name, then the persistence provider
+supplies a default id generator, of a type compatible with the value of
+the `strategy` member.
 
 [source,java]
 ----
